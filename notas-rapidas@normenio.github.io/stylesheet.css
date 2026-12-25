@@ -1,0 +1,22 @@
+.notas-icon { width: 20px; height: 20px; margin: 0 4px; }
+.notas-menu { width: 400px; spacing: 8px; padding: 4px 12px; }
+.notas-scroll { max-height: 420px; }
+.notas-list { spacing: 6px; }
+.notas-row { spacing: 2px; padding: 6px 6px 6px 8px; border-radius: 10px; background-color: rgba(127, 127, 127, 0.12); }
+.notas-row:hover { background-color: rgba(127, 127, 127, 0.22); }
+.notas-text { padding-right: 8px; }
+.notas-button { padding: 7px; border-radius: 99px; color: rgba(140, 148, 154, 1); }
+.notas-button:hover, .notas-button:focus { background-color: rgba(127, 127, 127, 0.35); color: inherit; }
+.notas-remove:hover, .notas-remove:focus { color: #ff7b63; }
+.notas-copied, .notas-copied:hover, .notas-copied:focus { color: #57e389; }
+.notas-drop { height: 3px; border-radius: 2px; background-color: #3ec7b0; }
+.notas-entry { border-radius: 10px; padding: 9px 12px; }
+.notas-dim { font-size: 0.85em; color: rgba(140, 148, 154, 1); }
+.notas-action { padding: 7px; border-radius: 99px; background-color: rgba(127, 127, 127, 0.12); }
+.notas-action:hover, .notas-action:focus { background-color: rgba(127, 127, 127, 0.35); }
+.notas-drag { border-radius: 10px; background-color: #3a444a; }
+.notas-writing { spacing: 8px; }
+.notas-header { spacing: 8px; padding: 2px 0 4px 0; }
+.notas-logo { width: 32px; height: 32px; margin-right: 2px; }
+.notas-title { font-size: 1.15em; font-weight: bold; }
+.notas-bar { width: 4px; border-radius: 2px; margin: 1px 8px 1px 0; }

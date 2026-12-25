@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.notas-rapidas" path="/org/gnome/shell/extensions/notas-rapidas/">
+    <key name="notes" type="as">
+      <default>[]</default>
+      <summary>Notas, na ordem em que aparecem no menu</summary>
+    </key>
+    <key name="colors" type="ai">
+      <default>[]</default>
+      <summary>Cor de cada nota, na mesma ordem</summary>
+    </key>
+    <key name="language" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="pt"/>
+        <choice value="en"/>
+        <choice value="es"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Idioma (auto = o do sistema)</summary>
+    </key>
+  </schema>
+</schemalist>

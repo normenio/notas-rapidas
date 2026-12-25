@@ -1,0 +1,10 @@
+{
+  "uuid": "notas-rapidas@normenio.github.io",
+  "name": "Notas Rápidas",
+  "description": "Quick notes in the top bar. Click the icon to see your notes and the + button to add a new one; each note can be copied to the clipboard, deleted or dragged to another position. Available in English, Portuguese and Spanish.\n\nThe clipboard is only written to, and only when you click the copy button. Notes are stored unencrypted on your computer and are never sent anywhere.\n\n---\n\nNotas rápidas na barra superior. Clique no ícone para ver as notas e no botão + para adicionar uma nova; cada nota pode ser copiada para a área de transferência, excluída ou arrastada para outra posição. Em português, inglês e espanhol.\n\nA extensão só escreve na área de transferência, e apenas quando você clica no botão de copiar. As notas ficam no seu computador, sem criptografia, e nunca são enviadas a lugar nenhum.",
+  "shell-version": [
+    "46"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.notas-rapidas",
+  "url": "https://github.com/normenio/notas-rapidas"
+}
